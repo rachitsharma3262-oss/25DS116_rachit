@@ -1,0 +1,19 @@
+DBMS(
+
+CREATE TABLE personal_Details (
+  personalid int,
+  name varchar (100),
+  age int,
+  city varchar(100)
+);
+
+INSERT INTO personal_Details VALUES (0001, 'Rachit', 19, 'Gurugram');
+INSERT INTO personal_Details VALUES (0002, 'Amit', 18, 'Delhi');
+INSERT INTO personal_Details VALUES (0003, 'rohan', 20, 'Sikkim');
+INSERT INTO personal_Details VALUES (0004, 'ritik', 24, 'Himachal');
+INSERT INTO personal_Details VALUES (0005, 'nikhil', 22, 'Assam');
+
+
+SELECT * FROM personal_Details;
+
+explain: we are making a table of personal details declaring personalid and age  as integer , name and city as varchar,
